@@ -9,3 +9,5 @@ Also permutation has length equal to original string but combinations are subset
 
 * A permutation is essentially an ordered combination, except the total length of each permutation must equal the original input.
 * Finding all permutations of a string is sort of the same as saying "find all anagrams of a string" (except our permutations might not all be real words)
+
+* https://leetcode.com/problems/binary-tree-preorder-traversal/discuss/2352690/Python-simple-8-Line-iterative-and-recursive-with-explanation
